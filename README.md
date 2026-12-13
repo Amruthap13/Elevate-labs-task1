@@ -78,27 +78,6 @@ The project uses GitHub Actions to automate the following process:
        Docker Hub
 ```
 
-## Screenshots
-
-### 1. Project Repository
-
-![GitHub Repository](images/01-github-repository.png)
-
-### 2. GitHub Actions Workflow
-
-![GitHub Actions Workflow](images/02-github-actions-workflow.png)
-
-### 3. Successful Build and Test
-
-![Build and Test Success](images/03-build-and-test-success.png)
-
-### 4. Successful Docker Image Build and Push
-
-![Docker Build and Push](images/04-docker-build-push-success.png)
-
-### 5. Docker Hub Image
-
-![Docker Hub Repository](images/05-dockerhub-image.png)
 
 ## Security
 
