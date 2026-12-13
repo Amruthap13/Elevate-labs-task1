@@ -154,12 +154,6 @@ The implemented pipeline successfully completed both jobs:
 
 The Docker image was successfully published to Docker Hub.
 
-### Evidence
-
-![GitHub Actions Successful Workflow](images/06-successful-workflow.png)
-
-![Docker Hub Published Image](images/05-dockerhub-image.png)
-
 ## 10. Conclusion
 
 This project provided practical experience with Node.js application development, Docker containerization, GitHub version control, and CI/CD automation.
